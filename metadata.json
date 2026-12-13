@@ -1,0 +1,6 @@
+{
+  "name": "Protocol: Verify",
+  "description": "100% offline 2D retro neural terminal interrogation game across 12 worlds and 12 cumulative TDF psychological domains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
